@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Veer 👋
 
-<!--
-**veer-vlsi/Veer-vlsi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Electronics & Communication Engineering Student
 
-Here are some ideas to get you started:
+### Interests
+- Embedded Systems
+- VLSI Design
+- FPGA
+- Wireless Communication
+- Antenna Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Programming
+- C
+- Arduino
+- ESP32
+- MATLAB
+
+### Currently Learning
+- Verilog HDL
+- HFSS
+- FPGA Design
+
+### Goal
+To become an Embedded Systems and VLSI Engineer.
